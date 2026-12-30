@@ -9,7 +9,7 @@ ThesisCircuit is an autonomous options research and paper-execution system built
 - **Live dashboard:** https://thesiscircuit.vercel.app/
 - **Production API:** https://thesiscircuit-production.up.railway.app/ (status note: the Railway deployment returned "Application not found" when checked on 2026-09-29; the hackathon evidence in this repository is unchanged)
 - **Public source:** https://github.com/kmt9967/thesiscircuit
-- **Author:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/)
+- **Profile:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/)
 
 ## Why it matters
 
